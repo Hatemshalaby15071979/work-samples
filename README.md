@@ -35,6 +35,18 @@ The goal is to show how an operational question becomes a governed, inspectable 
      the CI badge above is the live status. -->
 <!-- badges:end -->
 
+## What this is and why it's here
+
+Three self-contained work samples that show how operations problems turn into
+software: a reconciliation query that fails closed when keys collide, an
+on-device retrieval gate that escalates instead of guessing, and a proposal
+builder that records every assumption before it renders.
+
+Each sample is small on purpose — you can read it, run it, and check its output
+against its audit trail in minutes. They exist so the working method on this
+account (evidence before claims, offline by default, human in the loop) can be
+judged on real code rather than on descriptions.
+
 ## The samples
 
 | Sample | What it shows | Run it |
